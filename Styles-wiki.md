@@ -1,7 +1,6 @@
 Table of contents
 
 1.[Text](#text)
-
 1.[Button](#buttons)
 
 ## Text
