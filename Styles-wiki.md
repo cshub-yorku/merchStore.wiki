@@ -16,6 +16,7 @@
 |fontInter| applies font family Inter||
 |fontJura| applies font family Jura ||
 |themeColor| applies color specified in the theme as text||
+||||
 |**Text sizes**|||
 | variant h1| responsive h1| |\
 | h2| responsive h2 | |
