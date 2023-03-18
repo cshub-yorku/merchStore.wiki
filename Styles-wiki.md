@@ -1,12 +1,24 @@
 Table of contents
 
+1.[Text](#text)
 1.[Button](#buttons)
 
 ## Text
 |Class name| Details| Screenshot |
 |--|--|--|
 |**FONTS**|||
-||||
+|customFontWeight(**param**)|||
+|thin|||
+|normal|||
+|medium|||
+|semiBold|||
+|bold|||
+|heavy|||
+|fontIBM|||
+|fontInter|||
+|fontJura|||
+|themeColor|||
+|**Text sizes**|||
 | h1| just a white button | |\
 | h2| just a black button | |
 | h3| just a black button | |
