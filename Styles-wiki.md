@@ -39,6 +39,6 @@
 ## Select
 |Class name| Details| Screenshot |
 |--|--|--|
-| select_menu_black | just a white button | |\
-| select_black | just a white button | |\
+| select_black | Select component is slit into 2 parts: select and Menu item this one is for select| |\
+| select_menu_black | Style for Menu item element | |\
 
