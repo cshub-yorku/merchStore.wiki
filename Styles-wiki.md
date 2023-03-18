@@ -1,32 +1,29 @@
-Table of contents
-
-1.[Text](#text)
-1.[Button](#buttons)
+1. [Text](#text)
+1. [Button](#buttons)
 
 ## Text
 |Class name| Details| Screenshot |
 |--|--|--|
 |**FONTS**|||
 |customFontWeight(**param**)|||
-|thin|||
-|normal|||
-|medium|||
-|semiBold|||
-|bold|||
-|heavy|||
-|fontIBM|||
-|fontInter|||
-|fontJura|||
-|themeColor|||
+|thin| applys font weight of 100 ||
+|normal| applys font weight of 400 ||
+|medium| applys font weight of 500 ||
+|semiBold| applys font weight of 600 ||
+|bold| applys font weight of 700 ||
+|heavy|applys font weight of 900 ||
+|fontIBM| applies font family IBM ||
+|fontInter| applies font family Inter||
+|fontJura| applies font family Jura ||
+|themeColor| applies color specified in the theme as text||
 |**Text sizes**|||
-| h1| just a white button | |\
-| h2| just a black button | |
-| h3| just a black button | |
-| h4| just a black button | |
-| h5| just a black button | |
-| h6| just a black button | |
-| body1| just a black button | |
-| body1| just a black button | |
+| variant h1| responsive h1| |\
+| h2| responsive h2 | |
+| h3| responsive h3 | |
+| h4| responsive h4 | |
+| h5| responsive h5 | |
+| h6| responsive h6 | |
+| body1| responsive body1 | |
 
 
 ## Buttons
@@ -34,5 +31,6 @@ Table of contents
 |--|--|--|
 | button_white | just a white button | |\
 | button_black | just a black button | <img width="188" alt="Screenshot 2023-03-18 043758" src="https://user-images.githubusercontent.com/15855335/226085008-f03d4a5e-5479-4cc3-bacd-b6029033b25a.png">|
+
 
 
