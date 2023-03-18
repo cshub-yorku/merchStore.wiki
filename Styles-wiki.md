@@ -2,9 +2,11 @@ Table of contents
 
 1.[Button](#buttons)
 
-## Fonts
+## Text
 |Class name| Details| Screenshot |
 |--|--|--|
+|**FONTS**|||
+||||
 | h1| just a white button | |\
 | h2| just a black button | |
 | h3| just a black button | |
