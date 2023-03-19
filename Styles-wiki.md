@@ -46,6 +46,4 @@
 ## Text field
 |Class name| Details| Screenshot |
 |--|--|--|
-| field_white | Select component is slit into 2 parts: select and Menu item this one is for select|
-![Screenshot from 2023-03-18 22-37-44](https://user-images.githubusercontent.com/15855335/226150671-816bf3af-3cf0-4240-8db6-76c312a8e50c.png)
- |\
+| field_white | Select component is slit into 2 parts: select and Menu item this one is for select| ![Screenshot from 2023-03-18 22-37-44](https://user-images.githubusercontent.com/15855335/226150671-816bf3af-3cf0-4240-8db6-76c312a8e50c.png) |\
