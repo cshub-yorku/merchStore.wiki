@@ -7,7 +7,7 @@
 |Class name| Details| Screenshot |
 |--|--|--|
 |**FONTS**|||
-|customFontWeight(**param**)|||
+|customFontWeight(**param**)| applys specified font weight||
 |thin| applys font weight of 100 ||
 |normal| applys font weight of 400 ||
 |medium| applys font weight of 500 ||
