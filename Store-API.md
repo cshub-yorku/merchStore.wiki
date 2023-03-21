@@ -2,6 +2,17 @@ Store API is implemeted using [Context hook](https://react.dev/reference/react#c
 
 Context object can be accessed using custom hook ` useStoreContext() `. You can use this object and any other object litteral in js.
 
+example would be following piece of code
+
+    export  default  function  exampleFunction()  {
+
+            const cart = useStoreContext();
+
+		return (
+			<Button onClick={() => { cart.addItem(product) }}>
+		)
+	}
+
 Table of contents
 
 1. [Cart](#cartssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss)
