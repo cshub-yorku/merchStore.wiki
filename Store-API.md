@@ -1,0 +1,15 @@
+Store API is implemeted using [Context hook](https://react.dev/reference/react#context-hooks) and acts as a collection of states, variables and mothodes that implements different systems within the app.
+
+Context object can be accessed using custom hook ` useStoreContext() `. You can use this object and any other object litteral in js.
+
+Table of contents
+
+1. [Cart](#cartssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss)
+
+
+## Cart
+
+|Method| Description |
+|--|--|
+| addItem(product) | Stores and saves product object <br/> **NOTE!** product **MUST** contain id property|
+|removeItem(produc)|Removes product object from local and remote storage <br/> **NOTE!** product **MUST** contain id property|
