@@ -32,3 +32,4 @@ Table of contents
 |--|--|
 | getAllProducts() | Get products|
 | getProduct(product)| Get product by id |
+| updateProduct(product)| Fetches most up to date  |
