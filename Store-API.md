@@ -24,3 +24,10 @@ Table of contents
 |--|--|
 | addItem(product) | Stores and saves product object <br/> **NOTE!** product **MUST** contain id property|
 |removeItem(produc)|Removes product object from local and remote storage <br/> **NOTE!** product **MUST** contain id property|
+
+## Product
+
+|Method| Description |
+|--|--|
+| getAllProduct() | Get products|
+| getProduct(product)| Get product by id |
