@@ -1,4 +1,4 @@
-Store API is implemeted using [Context hook](https://react.dev/reference/react#context-hooks) and acts as a collection of states, variables and mothodes that implements different systems within the app.
+Store API is implemeted using [Context hook](https://react.dev/reference/react#context-hooks) and acts as a collection of states, variables and methodes that implements different systems within the app.
 
 Context object can be accessed using custom hook ` useStoreContext() `. You can use this object and any other object litteral in js.
 
