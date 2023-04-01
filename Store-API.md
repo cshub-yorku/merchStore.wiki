@@ -30,5 +30,5 @@ Table of contents
 
 |Method| Description |
 |--|--|
-| getAllProduct() | Get products|
+| getAllProducts() | Get products|
 | getProduct(product)| Get product by id |
