@@ -16,6 +16,7 @@ example would be following piece of code
 Table of contents
 
 1. [Cart](#cartssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss)
+1. [Product](#product)
 
 
 ## Cart
