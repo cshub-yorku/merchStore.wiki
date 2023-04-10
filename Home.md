@@ -6,7 +6,7 @@
 
 	    datasource_password=1234;
         datasource_url=jdbc:postgresql://localhost:5432/postgres;
-        datasource_username=postgres
+        datasource_username=postgres;
 
  - Make sure to run database and Java server using configuration.
  - Run react app. If anything comes up try changing url in StoreContext file in productUpdate method.
