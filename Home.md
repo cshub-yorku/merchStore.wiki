@@ -2,7 +2,7 @@
 
  - Install postgres, Intellij and pgAdmin
  - Open pgAdmin and run population script(coming soon)
- - Open backend folder with Intellij. There next to run open configuration window. Choose Driver.java as entry point and paste following environment variables in matching field. Put values from your db setup after = sign.
+ - Open backend folder with Intellij. There next to run button open configuration window. Choose Driver.java as entry point and paste following environment variables in matching field. Put values from your db setup after = sign.
 
 	    datasource_password=1234;
         datasource_url=jdbc:postgresql://localhost:5432/postgres;
