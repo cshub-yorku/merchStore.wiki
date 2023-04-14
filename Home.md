@@ -8,6 +8,8 @@
         datasource_url=jdbc:postgresql://localhost:5432/postgres;
         datasource_username=postgres;
 
+
+![Screenshot from 2023-04-14 18-37-05](https://user-images.githubusercontent.com/15855335/232166190-2c05d6b4-b361-4fc5-8508-cbdb65e48aac.png)
+
  - Make sure to run database and Java server using configuration.
  - Run react app. If anything comes up try changing url in StoreContext file in productUpdate method.
-![Screenshot from 2023-04-14 18-37-05](https://user-images.githubusercontent.com/15855335/232166190-2c05d6b4-b361-4fc5-8508-cbdb65e48aac.png)
