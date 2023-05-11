@@ -1,7 +1,7 @@
 ### How to run back-end
 
  - Install postgres, Intellij and pgAdmin
- - Open pgAdmin and run population script(coming soon)
+ - Open pgAdmin and run population script located in /frontend/db/testingData.sql
  - Open backend folder with Intellij. There next to run button open configuration window. Choose Driver.java as entry point and paste following environment variables in matching field. Put values from your db setup after = sign.
 
 	    datasource_password=1234;
