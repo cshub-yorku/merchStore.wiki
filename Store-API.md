@@ -25,6 +25,7 @@ Table of contents
 |--|--|
 | addItem(product) | Stores and saves product object <br/> **NOTE!** product **MUST** contain id property|
 |removeItem(produc)|Removes product object from local and remote storage <br/> **NOTE!** product **MUST** contain id property|
+|getAllItems()| Returns map of items in cart|
 
 ## Product
 
